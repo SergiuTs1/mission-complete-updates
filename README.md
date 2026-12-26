@@ -2,4 +2,5 @@
 
 Тут лежать файли для встановлення віджета Mission Complete для Windows. Віджет сам бере звідси нові версії.
 
-Найновіша версія: [Releases](https://github.com/SergiuTs1/mission-complete-updates/releases/latest)
+- `Mission-Complete-Setup-….exe`: файл для встановлення.
+- `latest.yml`: номер найновішої версії, контрольна сума файлу й підпис. Віджет ставить лише підписані версії.
