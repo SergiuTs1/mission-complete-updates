@@ -1,8 +1,8 @@
-version: 1.1.0
+version: 1.1.1
 files:
-  - url: Mission-Complete-Setup-1.1.0.exe
-    sha512: 8lP+JvwrDmyDM/68RX8NoVnZ4gfz041OeFLd9E3XMWonGJdLOEkYZE701DxBJnieWGhIjdwMgx5Tctkcbp54jw==
-path: Mission-Complete-Setup-1.1.0.exe
-sha512: 8lP+JvwrDmyDM/68RX8NoVnZ4gfz041OeFLd9E3XMWonGJdLOEkYZE701DxBJnieWGhIjdwMgx5Tctkcbp54jw==
-releaseDate: '2026-12-26T18:33:04.847Z'
-missionSignature: ELNTzmc3RYNUxyHojujfjkGyv5fAGwD/WjhptORwxrdjTDBlDEBo51yrwyYdtYAZpKbHBsvuwWbOTbRhzZV/CA==
+  - url: Mission-Complete-Setup-1.1.1.exe
+    sha512: G5tpsB2DMuxuPEikCx7E7zVsoMRhIJth66iBu3j52VMTfyL0gr0wc+K2TpJ4caqzyctSO7Ieq+5nr42eKb8+TA==
+path: Mission-Complete-Setup-1.1.1.exe
+sha512: G5tpsB2DMuxuPEikCx7E7zVsoMRhIJth66iBu3j52VMTfyL0gr0wc+K2TpJ4caqzyctSO7Ieq+5nr42eKb8+TA==
+releaseDate: '2026-12-26T20:25:07.481Z'
+missionSignature: BNIgb3Ix4u9qPCif+dMdpPayDKPyadX4x2hrH5eq/TZTalyJX3rfc3Jotv3yXDEa782fMjffgs06om9yB5i0Dg==
